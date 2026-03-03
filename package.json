@@ -1,0 +1,22 @@
+{
+  "name": "rstest-demo-app",
+  "version": "1.0.0",
+  "description": "Demo project for Rstest and coverage",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "test": "rstest",
+    "test:run": "rstest run",
+    "test:watch": "rstest watch",
+    "test:coverage": "rstest run --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@rstest/core": "^0.8.5",
+    "@rstest/coverage-istanbul": "^0.2.1",
+    "typescript": "^5.9.3"
+  }
+}
